@@ -83,7 +83,7 @@ export default function Counter() {
   const data = [
     { icon: "handshake", value: 10000, label: "Success Stories" },
     { icon: "users", value: 20000, label: "Satisfied Clients" },
-    { icon: "award", value: 6, label: "Years Experience" },
+    { icon: "award", value: 7, label: "Years Experience" },
     { icon: "building", value: 27, label: "Total Projects" }
   ];
 
